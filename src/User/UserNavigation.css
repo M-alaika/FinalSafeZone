@@ -1,0 +1,158 @@
+/* ====== User Navigation Bar ====== */
+.user-nav {
+  display: flex;
+  justify-content: space-between; /* title left, nav items center, right icons */
+  align-items: center;
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 15px;
+  width: 100%;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-wrap: nowrap; /* keep all items in one line */
+}
+
+/* Title */
+.nav-title h1 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Center Nav Items */
+.nav-items {
+  display: flex;
+  gap: 50px; /* distance between icons on desktop */
+  justify-content: center;
+  flex: 1;
+  flex-wrap: nowrap; /* prevent wrapping */
+}
+
+/* Individual Nav Item */
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background 0.2s, transform 0.2s;
+  border-radius: 8px;
+}
+
+.nav-item:hover {
+  background-color: #1e40af;
+  transform: scale(1.1);
+}
+
+/* Icons */
+.nav-icon {
+  font-size: 26px; /* desktop icon size */
+  margin-bottom: 4px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+/* Text under icon */
+.nav-item span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Right icons wrapper (Bell + Logout) */
+.nav-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Bell Icon */
+.nav-bell {
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.nav-bell:hover {
+  transform: scale(1.15);
+  color: #ffeb3b; /* hover color */
+}
+
+/* Logout Icon */
+.nav-logout {
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.nav-logout:hover {
+  transform: scale(1.15);
+  color: #ff5252; /* red hover for logout */
+}
+
+/* ================== ACTIVE STATE =================== */
+/* Active state for current page */
+.nav-item.active, .nav-bell.active, .nav-logout.active {
+  background-color: #1e40af;
+  transform: scale(1.1);
+}
+
+.nav-item.active .nav-icon, .nav-bell.active .nav-icon, .nav-logout.active .nav-icon {
+  color: #ffeb3b; /* highlight color for active icon */
+}
+
+/* ================== RESPONSIVE =================== */
+@media (max-width: 480px) {
+  .user-nav {
+    flex-direction: row; /* keep all in one row */
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+  }
+
+  .nav-title h1 {
+    font-size: 16px;
+  }
+
+  .nav-items {
+    gap: 15px; /* smaller gap for mobile */
+    flex-wrap: nowrap; /* prevent wrap */
+    justify-content: space-between; /* spread evenly */
+    width: 70%; /* enough space for all nav items */
+  }
+
+  .nav-item {
+    padding: 4px 6px;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .nav-icon {
+    font-size: 22px; /* smaller icons for mobile */
+  }
+
+  .nav-item span {
+    font-size: 11px;
+  }
+
+  .nav-right {
+    gap: 8px;
+  }
+
+  .nav-bell, .nav-logout {
+    align-self: center;
+  }
+
+  /* Hover effect on mobile */
+  .nav-item:hover, .nav-bell:hover, .nav-logout:hover {
+    background-color: #1e40af;
+    transform: scale(1.1);
+  }
+}

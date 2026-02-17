@@ -1,0 +1,52 @@
+.textbox-container {
+  position: relative;
+  width: 100%;
+}
+
+.textbox-input {
+  width: 100%;
+  padding: 10px 40px 10px 12px; /* extra right padding for icon */
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+.textbox-input:focus {
+  border: 1px solid #2563eb;
+}
+
+.textbox-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4b5563;
+  font-size: 18px;
+  pointer-events: none; /* makes input clickable even over icon */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .textbox-input {
+    padding: 8px 36px 8px 10px;
+    font-size: 13px;
+  }
+
+  .textbox-icon {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .textbox-input {
+    padding: 6px 32px 6px 8px;
+    font-size: 12px;
+  }
+
+  .textbox-icon {
+    font-size: 14px;
+  }
+}

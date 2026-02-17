@@ -1,0 +1,116 @@
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Wrapper ===== */
+.police-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e5e7eb;
+  padding: 20px;
+}
+
+/* ===== Main Card ===== */
+.police-container {
+  width: 100%;
+  max-width: 360px;
+  background: #f3f4f6;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== Header ===== */
+.police-header {
+  background: #2c5ea8;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 18px;
+  font-weight: 600;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+/* ===== Content ===== */
+.police-content {
+  padding: 35px 25px;
+  text-align: center;
+}
+
+.welcome-text {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+/* ===== Report Image ===== */
+.report-image-box {
+  background: #d1d5db;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 0 auto 35px auto;
+  width: 170px;
+}
+
+.report-image-box img {
+  width: 100%;
+}
+
+/* ===== Buttons ===== */
+.police-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  background-color: #2c5ea8;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.police-btn:hover {
+  background-color: #1e3f73;
+}
+
+
+
+/* ===================== */
+/* ===== Responsive ==== */
+/* ===================== */
+
+@media (max-width: 480px) {
+
+  .police-wrapper {
+    padding: 0;
+  }
+
+  .police-container {
+    max-width: 100%;
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .police-content {
+    padding: 40px 20px;
+  }
+
+  .welcome-text {
+    font-size: 18px;
+  }
+
+  .police-btn {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

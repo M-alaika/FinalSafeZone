@@ -1,0 +1,124 @@
+/* Container */
+.vps-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.vps-header {
+  display: flex;
+  align-items: center;
+  background-color: #2563eb;
+  color: white;
+  padding: 15px 10px;
+  font-weight: bold;
+  font-size: 1.3rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.vps-back {
+  cursor: pointer;
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.vps-title {
+  flex: 1;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* Main content */
+.vps-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card */
+.vps-card {
+  background-color: #e0e0f0;
+  padding: 25px 20px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Card text */
+.vps-card p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+/* Open Map Button */
+.vps-open-map {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.vps-map-icon {
+  font-size: 1.2rem;
+}
+
+/* Reject & Approve buttons */
+.vps-action-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.vps-reject,
+.vps-approve {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.vps-reject {
+  background-color: #9ca3af; /* gray */
+  color: white;
+}
+
+.vps-approve {
+  background-color: #2563eb; /* blue */
+  color: white;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .vps-card {
+    padding: 30px 25px;
+    max-width: 450px;
+  }
+
+  .vps-card p {
+    font-size: 1.05rem;
+  }
+
+  .vps-open-map {
+    font-size: 1.05rem;
+  }
+}

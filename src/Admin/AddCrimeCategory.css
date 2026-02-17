@@ -1,0 +1,113 @@
+/* Container */
+.acc-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.acc-header {
+  display: flex;
+  align-items: center;
+  background-color: #2563eb;
+  color: white;
+  padding: 15px 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.acc-back {
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.acc-title {
+  flex: 1;
+  text-align: center;
+}
+
+/* Main Section */
+.acc-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+  gap: 40px;
+}
+
+/* Icon */
+.acc-icon {
+  font-size: 100px;
+  color: #2563eb;
+  margin-top: 20px;
+}
+
+/* Form */
+.acc-form-group {
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.acc-form-group label {
+  font-weight: bold;
+}
+
+.acc-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #d1d5db;
+  font-size: 1rem;
+}
+
+/* Button */
+.acc-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 50px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.acc-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .acc-icon {
+    font-size: 120px;
+  }
+
+  .acc-button {
+    font-size: 1.1rem;
+  }
+}
+.acc-icon {
+  margin-top: 20px;
+}
+
+.acc-icon img {
+  width: 150px;
+  height: auto;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .acc-icon img {
+    width: 180px;
+  }
+}

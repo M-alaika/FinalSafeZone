@@ -1,0 +1,79 @@
+.safe-travel-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}
+
+.route-info-container {
+    padding: 15px;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+/* Input Fields Styling */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-field {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-field:focus {
+    border-color: #1a73e8;
+}
+
+.update-btn {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.update-btn:hover {
+    background-color: #1557b0;
+}
+
+/* Map Wrapper */
+.map-wrapper {
+    flex: 1;
+    width: 100%;
+    min-height: 300px; /* Mobile par kam se kam itni height ho */
+}
+
+/* Responsive for Desktop */
+@media (min-width: 768px) {
+    .route-info-container {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+    .input-group {
+        flex: 1;
+        margin-right: 10px;
+    }
+    .update-btn {
+        width: 120px;
+    }
+}

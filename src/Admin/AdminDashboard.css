@@ -1,0 +1,82 @@
+/* Container */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.dashboard-header {
+  background-color: #2563eb; /* Blue header */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Main content */
+.dashboard-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Welcome text */
+.welcome-text {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Logo */
+.dashboard-logo {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 250px;
+}
+
+.dashboard-btn {
+  padding: 12px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Responsive adjustments */
+@media (min-width: 600px) {
+  .button-container {
+    gap: 20px;
+  }
+
+  .dashboard-logo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .welcome-text {
+    font-size: 2rem;
+  }
+}

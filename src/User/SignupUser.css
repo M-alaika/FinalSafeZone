@@ -1,0 +1,178 @@
+/* ====== Reset & Base ====== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ====== Full Screen Wrapper ====== */
+.signup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  padding: 20px;
+}
+
+/* ====== Signup Card ====== */
+.signup-container {
+  width: 100%;
+  max-width: 360px;
+  background-color: #ffffff;
+  padding: 35px 25px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* ====== Logo ====== */
+.signup-logo {
+  width: 95px;
+  margin-bottom: 20px;
+}
+
+/* ====== Title ====== */
+.signup-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 25px;
+}
+
+/* ====== Input Fields ====== */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 45px 12px 18px;
+  border-radius: 30px;
+  border: none;
+  background-color: #f3f4f6;
+  font-size: 14px;
+  outline: none;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  background-color: #ffffff;
+  border: 1px solid #2563eb;
+  box-shadow: 0 0 5px rgba(37,99,235,0.5);
+}
+
+/* ====== Input Icon ====== */
+.icon {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4b5563;
+  font-size: 16px;
+}
+
+/* ====== Button ====== */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.signup-btn:hover {
+  background-color: #1e40af;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ====== Already Account Text ====== */
+.signup-text {
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* ================================================= */
+/* ================== RESPONSIVE =================== */
+/* ================================================= */
+@media (max-width: 480px) {
+
+  .signup-wrapper {
+    padding: 0;
+  }
+
+  .signup-container {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 40px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .signup-logo {
+    width: 80px;
+    margin-bottom: 20px;
+  }
+
+  .signup-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .input-group input {
+    padding: 10px 40px 10px 15px;
+    font-size: 13px;
+  }
+
+  .icon {
+    font-size: 14px;
+    right: 12px;
+  }
+
+  .signup-btn {
+    width: auto;
+    min-width: 120px;
+    padding: 10px 25px;
+    font-size: 14px;
+    align-self: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+
+  .signup-text {
+    font-size: 13px;
+    margin-top: 15px;
+  }
+}
+/* ====== Gender Radio Buttons ====== */
+.gender-group {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* yahan se distance control hoga */
+  margin-bottom: 20px;
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #111827;
+}
